@@ -5,7 +5,7 @@ export default function Header() {
   const [openMenu, setOpenMenu] = useState(null);
 
   return (
-    <header className="w-full bg-white shadow-sm rounded-4xl mx-auto">
+    <header className="w-full bg-white shadow-sm rounded-4xl mx-auto fixed top-4 left-0 right-0 z-50 max-w-[1440px]">
       <div className="mx-auto px-6 flex items-center justify-between h-14">
 
         {/* Logo */}
@@ -157,8 +157,11 @@ export default function Header() {
             <User size={20} />
           </button>
 
-          <button className="bg-blue-300 text-black px-6 py-2 rounded-full flex items-center gap-2 font-medium hover:bg-blue-400">
-            Consult an expert <span className="bg-black rounded-full text-white px-3 text-xl leading-none py-1">→</span>
+          <button className="bg-blue-300 cursor-pointer text-black px-6 py-1 rounded-full flex items-center gap-2 font-normal group">
+            Consult an expert <span class="bg-black rounded-[10rem] text-white px-3 text-[1.25rem] py-1 
+            transition-transform duration-500 group-hover:scale-110">
+            →
+        </span>
           </button>
         </div>
       </div>

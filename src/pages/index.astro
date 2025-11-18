@@ -2,16 +2,17 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../layout/header'
 import '../styles/global.css';
+import StatsSection from '../components/statSection.jsx';
 ---
 
 <Layout>
-	<div class="bg-[url('/images/banner.webp')] bg-cover bg-no-repeat h-full pt-10 lg:px-10">
+	<div class="bg-[url('/images/banner.webp')] bg-cover bg-no-repeat h-full pt-10 ">
 		
 		<Header client:load />
 		
 		<div>
 			<div class="text-center pt-40"> 
-				<h1 class="text-[5rem] font-medium text-white leading-16">
+				<h1 class="text-[5rem] font-medium text-white leading-20">
 					AI Customer Service<br/> Trusted by Enterprises
 				</h1>
 				<p class="text-[1.25rem] font-medium text-white leading-8 pt-10">
@@ -19,11 +20,23 @@ import '../styles/global.css';
 				</p>
 			</div>
 			<div class="flex justify-center mt-8">
-				<button class="bg-blue-300 text-black px-6 py-1 rounded-full flex items-center gap-2 font-normal">
-					Get Started 
-					<span class="bg-black rounded-[10rem] text-white px-3 text-[1.25rem] py-1">→</span>
-				</button>
-			</div>
+    <button class="bg-blue-300 cursor-pointer text-black px-6 py-1 rounded-full flex items-center gap-2 font-normal group">
+        Get Started 
+        <span class="bg-black rounded-[10rem] text-white px-3 text-[1.25rem] py-1 
+            transition-transform duration-500 group-hover:scale-110">
+            →
+        </span>
+    </button>
+</div>
+
 		</div>
+	</div>
+
+	<div class="text-center mt-20 mb-20">
+		<h1 class="text-[4rem] font-medium text-[#333333] leading-20">
+			Elevate your CX with AI agents <br/> proven to outperform humans
+		</h1>
+
+		<StatsSection client:visible />
 	</div>
 </Layout>
